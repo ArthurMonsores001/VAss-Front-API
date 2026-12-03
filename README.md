@@ -1,6 +1,13 @@
 # VassCommerce
 
-Catálogo de produtos com painel em React (Vite) consumindo uma API REST em Spring Boot.
+Catálogo de produtos com painel em React (Vite) consumindo uma API REST em Spring Boot
+
+## Grupo
+
+Arthur da Silva Monsores
+Hans Warhlich
+Joao Antonio Ribeiro da Silva Conceição
+Joao Vitor de Souza Machado
 
 ## Requisitos
 
